@@ -1,0 +1,9 @@
+.env
+
+.mypy_cache/
+.vscode/
+venv/
+__pycache__/
+.idea/
+
+941ed34d3ebc_create_categories_and_products_tables.py
